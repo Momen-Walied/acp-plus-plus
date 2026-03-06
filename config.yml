@@ -1,0 +1,16 @@
+servers:
+  - name: GoogleMaps
+    path: servers/node_modules/@modelcontextprotocol/server-google-maps/dist/index.js
+    type: node
+    env: 
+      GOOGLE_MAPS_API_KEY: "AIzaSyCCBbA7XRPAXDzGL0zp-l1nbw4f9dtqKuI"
+
+  - name: WebSearch
+    path: servers/searxng_mcp_server.py
+    type: python
+    env:
+      TAVILY_API_KEY: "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"
+
+defaults:
+  python_env_path: .venv/bin/python3
+  node_command: node

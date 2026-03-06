@@ -1,0 +1,144 @@
+{
+    "1": {
+        "1": {
+            "subtask_description": "Convert the address of Tompkins Square Park into geographic coordinates.",
+            "steps": {
+                "1": {
+                    "tool": "maps_geocode",
+                    "handles": "Geocoding the address of Tompkins Square Park",
+                    "input_vars": [
+                        {
+                            "name": "park_address",
+                            "parameter": [
+                                "address"
+                            ],
+                            "type": "string",
+                            "source": "LLM_Generated",
+                            "description": "Address of Tompkins Square Park",
+                            "value": "Tompkins Square Park, New York, NY",
+                            "dependencies": []
+                        }
+                    ],
+                    "output_vars": [
+                        {
+                            "name": "park_coordinates",
+                            "description": "Geographic coordinates (latitude and longitude) of Tompkins Square Park",
+                            "used_by": [
+                                {
+                                    "sub_task": 2,
+                                    "step": 1
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        "2": {
+            "subtask_description": "Find gyms within a 200m radius of Tompkins Square Park using its coordinates.",
+            "steps": {
+                "1": {
+                    "tool": "maps_search_places",
+                    "handles": "Searching for gyms near Tompkins Square Park",
+                    "input_vars": [
+                        {
+                            "name": "gym_search_query",
+                            "parameter": [
+                                "query"
+                            ],
+                            "type": "string",
+                            "source": "LLM_Generated",
+                            "description": "Search query for gyms",
+                            "value": "gyms",
+                            "dependencies": []
+                        },
+                        {
+                            "name": "park_coordinates",
+                            "parameter": [
+                                "location"
+                            ],
+                            "type": "object",
+                            "source": "TOOL_Output (sub_task 1, Step 1)",
+                            "description": "Coordinates of Tompkins Square Park",
+                            "value": "None",
+                            "dependencies": [
+                                {
+                                    "sub_task": 1,
+                                    "step": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "search_radius",
+                            "parameter": [
+                                "radius"
+                            ],
+                            "type": "number",
+                            "source": "LLM_Generated",
+                            "description": "Search radius in meters",
+                            "value": "200",
+                            "dependencies": []
+                        }
+                    ],
+                    "output_vars": [
+                        {
+                            "name": "gym_names",
+                            "description": "List of gym names within 200m of Tompkins Square Park",
+                            "used_by": [
+                                {
+                                    "sub_task": 3,
+                                    "step": 1
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        "3": {
+            "subtask_description": "Determine which gyms offer fitness classes before 7am.",
+            "steps": {
+                "1": {
+                    "tool": "web_search_and_answer",
+                    "handles": "Checking gym class schedules for early morning classes",
+                    "input_vars": [
+                        {
+                            "name": "gym_names",
+                            "parameter": [
+                                "query"
+                            ],
+                            "type": "string",
+                            "source": "TOOL_Output (sub_task 2, Step 1)",
+                            "description": "Query to find class schedules for each gym",
+                            "value": "None",
+                            "dependencies": [
+                                {
+                                    "sub_task": 2,
+                                    "step": 1
+                                }
+                            ]
+                        },
+                        {
+                            "name": "search_depth",
+                            "parameter": [
+                                "search_depth"
+                            ],
+                            "type": "string",
+                            "source": "LLM_Generated",
+                            "description": "Depth of the search",
+                            "value": "advanced",
+                            "dependencies": []
+                        }
+                    ],
+                    "output_vars": [
+                        {
+                            "name": "early_morning_classes",
+                            "description": "List of gyms with fitness classes before 7am",
+                            "used_by": []
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

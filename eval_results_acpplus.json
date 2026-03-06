@@ -1,0 +1,26 @@
+[
+  {
+    "id": "E01",
+    "difficulty": "easy",
+    "category": "single_tool_lookup",
+    "query": "What is the current weather in Tokyo, Japan?",
+    "blueprint_score": 100,
+    "blueprint_pass": true,
+    "answer_score": 100,
+    "answer_pass": true,
+    "time_seconds": 94.0,
+    "reasoning": "The answer fully satisfies all grade criteria. It explicitly includes the required city name 'Tokyo' in the location field ('Tokyo, Japan'). It also provides the temperature (22.5\u00b0C) as required. The information is presented clearly within the structured output."
+  },
+  {
+    "id": "E02",
+    "difficulty": "easy",
+    "category": "single_tool_lookup",
+    "query": "Find the latitude and longitude of the Eiffel Tower.",
+    "blueprint_score": 96,
+    "blueprint_pass": true,
+    "answer_score": 100,
+    "answer_pass": true,
+    "time_seconds": 97.3,
+    "reasoning": "The provided answer correctly includes the latitude (48.85837009999999) and longitude (2.2944813) of the Eiffel Tower. These coordinates are near the required 48.858, 2.294, satisfying the grade criteria precisely."
+  }
+]

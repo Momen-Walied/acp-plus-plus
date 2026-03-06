@@ -1,0 +1,402 @@
+[
+  {
+    "id": "E01",
+    "difficulty": "easy",
+    "query": "What is the current weather in Tokyo, Japan?",
+    "expected_tools": ["weather_get_current_weather"],
+    "grade_criteria": "Must include temperature and city name 'Tokyo'.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E02",
+    "difficulty": "easy",
+    "query": "Find the latitude and longitude of the Eiffel Tower.",
+    "expected_tools": ["GoogleMapsGeocode"],
+    "grade_criteria": "Must include coordinates near 48.858, 2.294.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E03",
+    "difficulty": "easy",
+    "query": "What are the top 3 trending topics in machine learning right now?",
+    "expected_tools": ["perplexity_reason"],
+    "grade_criteria": "Must return at least 3 topics or trends related to machine learning.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E04",
+    "difficulty": "easy",
+    "query": "Find Italian restaurants near Times Square, New York.",
+    "expected_tools": ["restaurant_search"],
+    "grade_criteria": "Must return at least 2 Italian restaurant names near Times Square.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E05",
+    "difficulty": "easy",
+    "query": "Find the address of Google headquarters using Google Maps.",
+    "expected_tools": ["GoogleMapsTextSearch"],
+    "grade_criteria": "Must include '1600 Amphitheatre Parkway' or 'Mountain View'.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E06",
+    "difficulty": "easy",
+    "query": "Search for recent news about artificial intelligence.",
+    "expected_tools": ["perplexity_ask"],
+    "grade_criteria": "Must return at least one news item about AI.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E07",
+    "difficulty": "easy",
+    "query": "What is the current weather in London, UK?",
+    "expected_tools": ["weather_get_current_weather"],
+    "grade_criteria": "Must include temperature and city name 'London'.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E08",
+    "difficulty": "easy",
+    "query": "What is the weather forecast for London for tomorrow?",
+    "expected_tools": ["weather_get_forecast"],
+    "grade_criteria": "Must include temperature and weather description for London.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E09",
+    "difficulty": "easy",
+    "query": "Find coffee shops near Central Park, Manhattan.",
+    "expected_tools": ["GoogleMapsNearbySearch"],
+    "grade_criteria": "Must return at least 2 coffee shop names.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E10",
+    "difficulty": "easy",
+    "query": "Get directions from San Francisco to Los Angeles by car.",
+    "expected_tools": ["GoogleMapsDirections"],
+    "grade_criteria": "Must include driving distance and estimated duration.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E11",
+    "difficulty": "easy",
+    "query": "Look up the stock price of Apple (AAPL).",
+    "expected_tools": ["perplexity_reason"],
+    "grade_criteria": "Must return a numerical stock price value.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E12",
+    "difficulty": "easy",
+    "query": "What is the population of Germany?",
+    "expected_tools": ["perplexity_reason"],
+    "grade_criteria": "Must return a number approximately around 83-84 million.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E13",
+    "difficulty": "easy",
+    "query": "Find hotels near the Colosseum in Rome.",
+    "expected_tools": ["hotel_search"],
+    "grade_criteria": "Must return at least 2 hotel names near the Colosseum.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E14",
+    "difficulty": "easy",
+    "query": "Search for flights from New York to London for next Friday.",
+    "expected_tools": ["flight_search"],
+    "grade_criteria": "Must return at least one flight with airline and price.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "E15",
+    "difficulty": "easy",
+    "query": "List all public Slack channels available.",
+    "expected_tools": ["slack_list_channels"],
+    "grade_criteria": "Must return at least one channel name.",
+    "category": "single_tool_lookup"
+  },
+  {
+    "id": "M01",
+    "difficulty": "medium",
+    "query": "Find the best-rated Italian restaurant near the Eiffel Tower in Paris and get directions from the Louvre to that restaurant.",
+    "expected_tools": ["GoogleMapsGeocode", "GoogleMapsNearbySearch", "GoogleMapsDirections"],
+    "grade_criteria": "Must include restaurant name with rating AND driving/walking directions with distance.",
+    "category": "multi_tool_chain"
+  },
+  {
+    "id": "M02",
+    "difficulty": "medium",
+    "query": "Check the weather in Dubai for this weekend and find 3 hotels near Burj Khalifa with their ratings.",
+    "expected_tools": ["weather_get_forecast", "GoogleMapsNearbySearch"],
+    "grade_criteria": "Must include weather data AND at least 3 hotel names with ratings.",
+    "category": "multi_tool_chain"
+  },
+  {
+    "id": "M03",
+    "difficulty": "medium",
+    "query": "Research the top 5 programming languages in 2024 and explain why each is popular.",
+    "expected_tools": ["perplexity_reason"],
+    "grade_criteria": "Must list 5 programming languages with explanations for each.",
+    "category": "research"
+  },
+  {
+    "id": "M04",
+    "difficulty": "medium",
+    "query": "Research 'React vs Vue.js comparison 2024' and create a chart comparing their GitHub stars over time.",
+    "expected_tools": ["perplexity_ask", "quickchart_generate_chart"],
+    "grade_criteria": "Must include framework comparison data and either a chart URL or chart data.",
+    "category": "multi_tool_chain"
+  },
+  {
+    "id": "M05",
+    "difficulty": "medium",
+    "query": "Find the distance between MIT and Harvard University, and check what restaurants are near the midpoint.",
+    "expected_tools": ["GoogleMapsGeocode", "GoogleMapsDirections", "GoogleMapsNearbySearch"],
+    "grade_criteria": "Must include distance between universities AND at least 2 restaurant names.",
+    "category": "multi_tool_chain"
+  },
+  {
+    "id": "M06",
+    "difficulty": "medium",
+    "query": "Get the weather in both Tokyo and Osaka, then compare which city is warmer today.",
+    "expected_tools": ["weather_get_current_weather"],
+    "grade_criteria": "Must include temperature for both cities AND a comparison statement.",
+    "category": "comparison"
+  },
+  {
+    "id": "M07",
+    "difficulty": "medium",
+    "query": "Find all Starbucks locations within 2km of Wall Street, NYC, and get the rating for each.",
+    "expected_tools": ["GoogleMapsGeocode", "GoogleMapsNearbySearch"],
+    "grade_criteria": "Must return at least 2 Starbucks locations with ratings.",
+    "category": "multi_tool_chain"
+  },
+  {
+    "id": "M08",
+    "difficulty": "medium",
+    "query": "Research the latest developments in quantum computing and summarize the top 3 breakthroughs from 2024.",
+    "expected_tools": ["perplexity_ask"],
+    "grade_criteria": "Must mention at least 3 specific breakthroughs or developments.",
+    "category": "research"
+  },
+  {
+    "id": "M09",
+    "difficulty": "medium",
+    "query": "Find the cheapest gas stations near LAX airport and get directions from Santa Monica to the cheapest one.",
+    "expected_tools": ["GoogleMapsNearbySearch", "GoogleMapsDirections"],
+    "grade_criteria": "Must include gas station names AND driving directions with duration.",
+    "category": "multi_tool_chain"
+  },
+  {
+    "id": "M10",
+    "difficulty": "medium",
+    "query": "Search for 'Python web framework comparison 2024' and create a chart visualizing the popularity of the top 5 frameworks.",
+    "expected_tools": ["perplexity_reason", "quickchart_generate_chart"],
+    "grade_criteria": "Must list at least 3 frameworks with popularity metrics AND chart data.",
+    "category": "multi_tool_chain"
+  },
+  {
+    "id": "M11",
+    "difficulty": "medium",
+    "query": "Find museums near the Colosseum in Rome and get the weather forecast for visiting this Saturday.",
+    "expected_tools": ["GoogleMapsNearbySearch", "weather_get_forecast"],
+    "grade_criteria": "Must include at least 2 museum names AND weather for Saturday.",
+    "category": "multi_tool_chain"
+  },
+  {
+    "id": "M12",
+    "difficulty": "medium",
+    "query": "Compare the populations and GDPs of Japan and South Korea — which country has a higher GDP per capita?",
+    "expected_tools": ["perplexity_reason"],
+    "grade_criteria": "Must include population and GDP data for both countries AND a comparison answer.",
+    "category": "comparison"
+  },
+  {
+    "id": "M13",
+    "difficulty": "medium",
+    "query": "Find the 3 nearest hospitals to the Sydney Opera House and get driving directions from Sydney Airport to the closest one.",
+    "expected_tools": ["GoogleMapsGeocode", "GoogleMapsNearbySearch", "GoogleMapsDirections"],
+    "grade_criteria": "Must include hospital names AND driving directions with distance/time.",
+    "category": "multi_tool_chain"
+  },
+  {
+    "id": "M14",
+    "difficulty": "medium",
+    "query": "Search for recent research papers about 'transformer architecture' and summarize the top 3 findings.",
+    "expected_tools": ["perplexity_ask"],
+    "grade_criteria": "Must mention at least 3 specific papers or findings.",
+    "category": "research"
+  },
+  {
+    "id": "M15",
+    "difficulty": "medium",
+    "query": "Find pharmacies near Times Square that are open now and get walking directions from Grand Central Terminal to the nearest one.",
+    "expected_tools": ["GoogleMapsNearbySearch", "GoogleMapsDirections"],
+    "grade_criteria": "Must include pharmacy name(s) AND walking directions with time estimate.",
+    "category": "multi_tool_chain"
+  },
+  {
+    "id": "H01",
+    "difficulty": "hard",
+    "query": "Plan a 1-day Tokyo itinerary: get the weather, find the top 3 attractions, find a sushi restaurant near each attraction, and create a chart showing distances between them.",
+    "expected_tools": ["weather_get_current_weather", "GoogleMapsTextSearch", "GoogleMapsNearbySearch", "GoogleMapsDirections", "quickchart_generate_chart"],
+    "grade_criteria": "Must include weather, 3 attractions, 3 restaurants, and distance data or chart.",
+    "category": "complex_planning"
+  },
+  {
+    "id": "H02",
+    "difficulty": "hard",
+    "query": "Compare San Francisco, Seattle, and Austin as places to live: weather, cost of living, top tech companies nearby, and create a comparison chart.",
+    "expected_tools": ["weather_get_current_weather", "perplexity_ask", "GoogleMapsTextSearch", "quickchart_generate_chart"],
+    "grade_criteria": "Must include data for all 3 cities across all criteria AND a comparison chart.",
+    "category": "complex_planning"
+  },
+  {
+    "id": "H03",
+    "difficulty": "hard",
+    "query": "Research the top 5 open-source LLM projects, compare their capabilities, community size, and recent developments, then create a summary report.",
+    "expected_tools": ["perplexity_ask", "quickchart_generate_chart"],
+    "grade_criteria": "Must include 5 projects with detailed comparison AND recent news.",
+    "category": "research"
+  },
+  {
+    "id": "H04",
+    "difficulty": "hard",
+    "query": "Plan a food tour in Barcelona: find the top 5 neighborhoods for food, locate the best-rated restaurant in each, get walking directions between them in order, and check the weather.",
+    "expected_tools": ["perplexity_ask", "GoogleMapsTextSearch", "GoogleMapsNearbySearch", "GoogleMapsDirections", "weather_get_current_weather"],
+    "grade_criteria": "Must include 5 neighborhoods, 5 restaurants with ratings, walking route, and weather.",
+    "category": "complex_planning"
+  },
+  {
+    "id": "H05",
+    "difficulty": "hard",
+    "query": "Find the 3 best coworking spaces in Berlin, compare their ratings and prices, get transit directions from Berlin Central Station to each, and recommend the best one based on all factors.",
+    "expected_tools": ["GoogleMapsTextSearch", "GoogleMapsNearbySearch", "GoogleMapsDirections", "perplexity_ask"],
+    "grade_criteria": "Must include 3 spaces with ratings, transit directions, AND a recommendation.",
+    "category": "complex_planning"
+  },
+  {
+    "id": "H06",
+    "difficulty": "hard",
+    "query": "Analyze the current JavaScript ecosystem: find the top 10 npm packages by usage, their key features, and create a popularity comparison chart.",
+    "expected_tools": ["perplexity_ask", "quickchart_generate_chart"],
+    "grade_criteria": "Must include 10 packages with features and chart data.",
+    "category": "research"
+  },
+  {
+    "id": "H07",
+    "difficulty": "hard",
+    "query": "Plan a weekend trip from London to Paris: find the Eurostar schedule, locate a hotel near the Champs-Élysées, find 3 restaurants nearby, get weekend weather for Paris, and estimate total trip cost.",
+    "expected_tools": ["perplexity_ask", "GoogleMapsTextSearch", "GoogleMapsNearbySearch", "weather_get_forecast"],
+    "grade_criteria": "Must include transport info, hotel, 3 restaurants, weather, AND cost estimate.",
+    "category": "complex_planning"
+  },
+  {
+    "id": "H08",
+    "difficulty": "hard",
+    "query": "Compare the AI research output of MIT, Stanford, and CMU: find recent papers from each, compare their research strengths, and create a comparison report with charts.",
+    "expected_tools": ["perplexity_ask", "quickchart_generate_chart"],
+    "grade_criteria": "Must include research info for all 3 universities AND chart.",
+    "category": "research"
+  },
+  {
+    "id": "H09",
+    "difficulty": "hard",
+    "query": "Create a complete guide for a vegetarian visiting Kyoto: find 5 vegetarian restaurants with ratings, nearby temples for each, walking directions between them, and current weather.",
+    "expected_tools": ["GoogleMapsTextSearch", "GoogleMapsNearbySearch", "GoogleMapsDirections", "weather_get_current_weather"],
+    "grade_criteria": "Must include 5 restaurants, nearby temples, walking route, and weather.",
+    "category": "complex_planning"
+  },
+  {
+    "id": "H10",
+    "difficulty": "hard",
+    "query": "Build a tech startup location analysis: compare Singapore, Dubai, and Lisbon on tech talent, cost of office space, weather, quality of life, and generate a weighted comparison chart.",
+    "expected_tools": ["perplexity_ask", "weather_get_current_weather", "GoogleMapsTextSearch", "quickchart_generate_chart"],
+    "grade_criteria": "Must include data for all 3 cities across all criteria AND weighted comparison.",
+    "category": "complex_planning"
+  },
+  {
+    "id": "H11",
+    "difficulty": "hard",
+    "query": "Research the state of quantum computing: find the top 5 companies, their recent breakthroughs, and create a timeline chart of key milestones.",
+    "expected_tools": ["perplexity_ask", "quickchart_generate_chart"],
+    "grade_criteria": "Must include 5 companies, breakthroughs, AND timeline data.",
+    "category": "research"
+  },
+  {
+    "id": "H12",
+    "difficulty": "hard",
+    "query": "Plan an art gallery crawl in Manhattan: find the top 7 galleries, their current exhibitions, walking route between them, nearby lunch spots, and create a schedule.",
+    "expected_tools": ["GoogleMapsTextSearch", "GoogleMapsNearbySearch", "GoogleMapsDirections", "perplexity_ask"],
+    "grade_criteria": "Must include 7 galleries, exhibition info, walking route, and lunch spots.",
+    "category": "complex_planning"
+  },
+  {
+    "id": "H13",
+    "difficulty": "hard",
+    "query": "Competitive analysis of cloud providers: compare AWS, Azure, and GCP on pricing for a medium startup, find recent outage reports, developer satisfaction surveys, and create a recommendation report.",
+    "expected_tools": ["perplexity_ask", "quickchart_generate_chart"],
+    "grade_criteria": "Must include pricing comparison, outage info, satisfaction data, AND recommendation.",
+    "category": "research"
+  },
+  {
+    "id": "H14",
+    "difficulty": "hard",
+    "query": "Plan a marathon training camp in Boulder, Colorado: find 3 running trails, nearby sports stores, healthy restaurants, weekly weather forecast, and create a 7-day training schedule chart.",
+    "expected_tools": ["GoogleMapsTextSearch", "GoogleMapsNearbySearch", "weather_get_forecast", "perplexity_ask", "quickchart_generate_chart"],
+    "grade_criteria": "Must include trails, stores, restaurants, weather, AND training schedule.",
+    "category": "complex_planning"
+  },
+  {
+    "id": "H15",
+    "difficulty": "hard",
+    "query": "Create a comprehensive tech salary report: compare software engineer salaries in SF, NYC, London, Berlin, and Singapore, factor in cost of living, tax rates, and create a net income comparison chart.",
+    "expected_tools": ["perplexity_ask", "quickchart_generate_chart"],
+    "grade_criteria": "Must include salary data for all 5 cities, CoL adjustments, tax info, AND chart.",
+    "category": "research"
+  },
+  {
+    "id": "H16",
+    "difficulty": "hard",
+    "query": "Design a smart city dashboard: research the top 5 smart city initiatives globally, find their key metrics, locate each city on a map with coordinates, and create a comparative visualization.",
+    "expected_tools": ["perplexity_ask", "GoogleMapsGeocode", "quickchart_generate_chart"],
+    "grade_criteria": "Must include 5 cities, metrics for each, coordinates, AND visualization data.",
+    "category": "research"
+  },
+  {
+    "id": "H17",
+    "difficulty": "hard",
+    "query": "Plan a photography trip to Iceland: find the top 5 photography locations, get GPS coordinates for each, check weather forecast, find accommodation nearby, and create a driving route map.",
+    "expected_tools": ["perplexity_ask", "GoogleMapsGeocode", "GoogleMapsDirections", "weather_get_forecast", "GoogleMapsNearbySearch"],
+    "grade_criteria": "Must include 5 locations with GPS, weather info, accommodation, AND route.",
+    "category": "complex_planning"
+  },
+  {
+    "id": "H18",
+    "difficulty": "hard",
+    "query": "Analyze the EV charging infrastructure: compare charging station density in LA, Amsterdam, and Shenzhen, find top EV models in each market, energy costs, and create a readiness score chart.",
+    "expected_tools": ["perplexity_ask", "GoogleMapsTextSearch", "quickchart_generate_chart"],
+    "grade_criteria": "Must include station data for 3 cities, EV models, costs, AND readiness chart.",
+    "category": "research"
+  },
+  {
+    "id": "H19",
+    "difficulty": "hard",
+    "query": "Create a remote work city guide: evaluate Lisbon, Bali, and Medellín on internet speed, coworking spaces (find 3 in each), visa requirements, monthly living cost, and weather, then rank them overall.",
+    "expected_tools": ["perplexity_ask", "GoogleMapsTextSearch", "GoogleMapsNearbySearch", "weather_get_current_weather"],
+    "grade_criteria": "Must include all criteria for all 3 cities, coworking spaces, AND final ranking.",
+    "category": "complex_planning"
+  },
+  {
+    "id": "H20",
+    "difficulty": "hard",
+    "query": "Build a university research collaboration report: find the top 3 AI research labs at Stanford, MIT, and Oxford, identify their recent publications, find travel routes between campuses, and create a collaboration summary.",
+    "expected_tools": ["perplexity_ask", "GoogleMapsDirections", "quickchart_generate_chart"],
+    "grade_criteria": "Must include 9 labs (3 per university), publications, travel info, AND summary.",
+    "category": "research"
+  }
+]

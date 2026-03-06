@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "avg_f1": 0.029099999999999997,
+    "accuracy": 0.0,
+    "total_tokens": 37965,
+    "total_llm_calls": 16,
+    "total_tool_calls": 20,
+    "total_time": 74.81051802635193,
+    "tasks_count": 5
+  },
+  "results": [
+    {
+      "task_id": "b36ef2d8",
+      "difficulty": "Hard",
+      "query": "Which gyms near Tompkins Square Park (<200m) have fitness classes before 7am?",
+      "gold_answer": "CrossFit East River\nAvea Pilates",
+      "predicted_answer": "StuyFitness",
+      "f1": 0.0,
+      "accuracy": 0,
+      "answer_type": "list",
+      "steps": 4,
+      "llm_calls": 4,
+      "tool_calls": 6,
+      "total_tokens": 11004,
+      "elapsed_seconds": 26.9
+    },
+    {
+      "task_id": "a9074997",
+      "difficulty": "Hard",
+      "query": "What are hikes in Yellowstone that have been recommended by at least three different people with kids and are highly rated on TripAdvisor (an average from 4.5/5 from at least 50 reviews)?",
+      "gold_answer": "Trout lake trail\nArtist Point\nFountain Paint Pot\nLone Star Geyser\nStorm Point Trail",
+      "predicted_answer": "Fairy Falls  \nTrout Lake  \nMammoth Hot Springs Trail",
+      "f1": 0.1455,
+      "accuracy": 0,
+      "answer_type": "list",
+      "steps": 4,
+      "llm_calls": 4,
+      "tool_calls": 3,
+      "total_tokens": 7249,
+      "elapsed_seconds": 24.3
+    },
+    {
+      "task_id": "2aa5dd83",
+      "difficulty": "Medium",
+      "query": "Based on recent years (2020-2023), how likely am I to hit a rainy day (at least 0.5mm of precipitation) if I travel to Seattle during the first week of September? (provide the answer in percentage)",
+      "gold_answer": "14.2",
+      "predicted_answer": "UNANSWERABLE",
+      "f1": 0.0,
+      "accuracy": 0,
+      "answer_type": "unanswerable",
+      "steps": 2,
+      "llm_calls": 2,
+      "tool_calls": 1,
+      "total_tokens": 3084,
+      "elapsed_seconds": 8.8
+    },
+    {
+      "task_id": "2ddae3b7",
+      "difficulty": "Medium",
+      "query": "What's the lowest price a Single Family house was sold in Queen Anne in January 2023?",
+      "gold_answer": "1010000",
+      "predicted_answer": "INSUFFICIENT_DATA",
+      "f1": 0.0,
+      "accuracy": 0,
+      "answer_type": "number",
+      "steps": 2,
+      "llm_calls": 2,
+      "tool_calls": 1,
+      "total_tokens": 3061,
+      "elapsed_seconds": 5.4
+    },
+    {
+      "task_id": "797f7a5b",
+      "difficulty": "Hard",
+      "query": "Which restaurants (not takeaway only) within 1 blocks of Washington Square Park have vegan mains for under $15?",
+      "gold_answer": "Shanghai villa",
+      "predicted_answer": "Tartinery Caf\u00e9 - Bar | Greenwich Village",
+      "f1": 0.0,
+      "accuracy": 0,
+      "answer_type": "string",
+      "steps": 4,
+      "llm_calls": 4,
+      "tool_calls": 9,
+      "total_tokens": 13567,
+      "elapsed_seconds": 9.4
+    }
+  ]
+}

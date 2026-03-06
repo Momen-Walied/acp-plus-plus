@@ -1,0 +1,54 @@
+{
+    "1": {
+        "subtask_description": "Find the lowest sale price for a Single Family house in Queen Anne during January 2023.",
+        "steps": {
+            "1": {
+                "tool": "web_search_and_answer",
+                "handles": "Searching for the lowest sale price of a Single Family house in Queen Anne in January 2023",
+                "input_vars": [
+                    {
+                        "name": "sale_price_query",
+                        "parameter": [
+                            "query"
+                        ],
+                        "type": "string",
+                        "source": "LLM_Generated",
+                        "description": "Search query to find the lowest sale price of a Single Family house in Queen Anne in January 2023",
+                        "value": "lowest sale price Single Family house Queen Anne January 2023",
+                        "dependencies": []
+                    },
+                    {
+                        "name": "search_depth",
+                        "parameter": [
+                            "search_depth"
+                        ],
+                        "type": "string",
+                        "source": "LLM_Generated",
+                        "description": "Depth of the search",
+                        "value": "advanced",
+                        "dependencies": []
+                    },
+                    {
+                        "name": "max_results",
+                        "parameter": [
+                            "max_results"
+                        ],
+                        "type": "integer",
+                        "source": "LLM_Generated",
+                        "description": "Maximum number of search results",
+                        "value": "7",
+                        "dependencies": []
+                    }
+                ],
+                "output_vars": [
+                    {
+                        "name": "lowest_sale_price",
+                        "description": "The lowest sale price of a Single Family house in Queen Anne in January 2023 based on the web search results.",
+                        "used_by": [],
+                        "value": "```json\n    {\n      \"price\": 360000,\n      \"currency\": \"USD\",\n      \"property_details\": {\n        \"bedrooms\": 2,\n        \"bathrooms\": 1\n      },\n      \"context\": \"This data reflects the market trends of January 2023 in Queen Anne, Seattle.\"\n    }\n    ```"
+                    }
+                ]
+            }
+        }
+    }
+}

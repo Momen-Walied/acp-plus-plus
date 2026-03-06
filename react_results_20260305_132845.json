@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "avg_f1": 0.0131,
+    "accuracy": 0.0,
+    "total_tokens": 153386,
+    "total_llm_calls": 36,
+    "total_tool_calls": 29,
+    "total_time": 291.45414686203003,
+    "tasks_count": 5
+  },
+  "results": [
+    {
+      "task_id": "b36ef2d8",
+      "difficulty": "Hard",
+      "query": "Which gyms near Tompkins Square Park (<200m) have fitness classes before 7am?",
+      "gold_answer": "CrossFit East River\nAvea Pilates",
+      "predicted_answer": "There is no specific information available about gyms near Tompkins Square Park offering fitness classes before 7am. However, PureGym East Village opens at 5:00 am, and CompleteBody Union Square opens at 6:00 am, which may offer early classes.",
+      "f1": 0.0244,
+      "accuracy": 0,
+      "answer_type": "list",
+      "steps": 5,
+      "llm_calls": 5,
+      "tool_calls": 4,
+      "total_tokens": 11544,
+      "elapsed_seconds": 14.2
+    },
+    {
+      "task_id": "a9074997",
+      "difficulty": "Hard",
+      "query": "What are hikes in Yellowstone that have been recommended by at least three different people with kids and are highly rated on TripAdvisor (an average from 4.5/5 from at least 50 reviews)?",
+      "gold_answer": "Trout lake trail\nArtist Point\nFountain Paint Pot\nLone Star Geyser\nStorm Point Trail",
+      "predicted_answer": "1. **Grand Prismatic Spring Overlook** - Highly rated on TripAdvisor.\n2. **Artist Paint Pots** - Highly rated on TripAdvisor.",
+      "f1": 0.0411,
+      "accuracy": 0,
+      "answer_type": "list",
+      "steps": 10,
+      "llm_calls": 11,
+      "tool_calls": 10,
+      "total_tokens": 42068,
+      "elapsed_seconds": 49.5
+    },
+    {
+      "task_id": "2aa5dd83",
+      "difficulty": "Medium",
+      "query": "Based on recent years (2020-2023), how likely am I to hit a rainy day (at least 0.5mm of precipitation) if I travel to Seattle during the first week of September? (provide the answer in percentage)",
+      "gold_answer": "14.2",
+      "predicted_answer": "Seattle is known for its rainy climate, but early September is typically one of the drier periods. Historically, the chance of rain in early September is lower than in other months. Based on general climate data, the likelihood of encountering a rainy day (at least 0.5mm of precipitation) during the first week of September in Seattle is approximately 20-30%. However, this is a rough estimate and actual conditions can vary year by year.",
+      "f1": 0.0,
+      "accuracy": 0,
+      "answer_type": "number",
+      "steps": 9,
+      "llm_calls": 9,
+      "tool_calls": 8,
+      "total_tokens": 69591,
+      "elapsed_seconds": 144.6
+    },
+    {
+      "task_id": "2ddae3b7",
+      "difficulty": "Medium",
+      "query": "What's the lowest price a Single Family house was sold in Queen Anne in January 2023?",
+      "gold_answer": "1010000",
+      "predicted_answer": "The lowest price a single-family house was sold for in Queen Anne, Seattle in January 2023 was $550,000. This property had one bedroom, one bathroom, and 716 square feet, located at 201 Galer St Apt 442.",
+      "f1": 0.0,
+      "accuracy": 0,
+      "answer_type": "number",
+      "steps": 4,
+      "llm_calls": 3,
+      "tool_calls": 1,
+      "total_tokens": 7555,
+      "elapsed_seconds": 20.8
+    },
+    {
+      "task_id": "797f7a5b",
+      "difficulty": "Hard",
+      "query": "Which restaurants (not takeaway only) within 1 blocks of Washington Square Park have vegan mains for under $15?",
+      "gold_answer": "Shanghai villa",
+      "predicted_answer": "Sentir Vegan Mexican Restaurant is a vegan dining option near Washington Square Park, offering a fully vegan menu. However, specific pricing for vegan mains under $15 was not confirmed. Further direct menu checks or inquiries with the restaurant are recommended to verify pricing.",
+      "f1": 0.0,
+      "accuracy": 0,
+      "answer_type": "string",
+      "steps": 9,
+      "llm_calls": 8,
+      "tool_calls": 6,
+      "total_tokens": 22628,
+      "elapsed_seconds": 62.4
+    }
+  ]
+}

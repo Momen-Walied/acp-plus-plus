@@ -1,0 +1,72 @@
+[
+  {
+    "id": "b36ef2d8",
+    "full_id": "b36ef2d8f2643b80e74a44ce3403f674ecb2aed7fd36afeaa289061a59feef92",
+    "difficulty": "Hard",
+    "task": "Which gyms near Tompkins Square Park (<200m) have fitness classes before 7am?",
+    "gold_answer": "CrossFit East River\nAvea Pilates",
+    "extracted_answer": "UNANSWERABLE",
+    "f1": 0.0,
+    "accuracy": 0,
+    "answer_type": "list",
+    "time_seconds": 448.5,
+    "pipeline_error": null,
+    "blueprint_size": 1
+  },
+  {
+    "id": "a9074997",
+    "full_id": "a9074997e698f912b9e751779ea19c1e92fa148404e90e0ae997acea3f9559b0",
+    "difficulty": "Hard",
+    "task": "What are hikes in Yellowstone that have been recommended by at least three different people with kids and are highly rated on TripAdvisor (an average from 4.5/5 from at least 50 reviews)?",
+    "gold_answer": "Trout lake trail\nArtist Point\nFountain Paint Pot\nLone Star Geyser\nStorm Point Trail",
+    "extracted_answer": "Fairy Falls Trail  \nMystic Falls Trail  \nLamar Valley Trail  \nStorm Point Trail  \nYellowstone River Picnic Area Trail",
+    "f1": 0.1011,
+    "accuracy": 0,
+    "answer_type": "list",
+    "time_seconds": 415.4,
+    "pipeline_error": null,
+    "blueprint_size": 1
+  },
+  {
+    "id": "2aa5dd83",
+    "full_id": "2aa5dd83fbcd0dce9a3dd4592106e5b5edf738008d932e357d477bba80e59ccf",
+    "difficulty": "Medium",
+    "task": "Based on recent years (2020-2023), how likely am I to hit a rainy day (at least 0.5mm of precipitation) if I travel to Seattle during the first week of September? (provide the answer in percentage)",
+    "gold_answer": "14.2",
+    "extracted_answer": "0%",
+    "f1": 0.0,
+    "accuracy": 0,
+    "answer_type": "number",
+    "time_seconds": 746.4,
+    "pipeline_error": null,
+    "blueprint_size": 1
+  },
+  {
+    "id": "2ddae3b7",
+    "full_id": "2ddae3b7a208e3c25f14d82d7a1faaaa1832fbf950b4dac345e755c4c361f294",
+    "difficulty": "Medium",
+    "task": "What's the lowest price a Single Family house was sold in Queen Anne in January 2023?",
+    "gold_answer": "1010000",
+    "extracted_answer": "",
+    "f1": 0.0,
+    "accuracy": 0,
+    "answer_type": "empty",
+    "time_seconds": 163.5,
+    "pipeline_error": "Diverse Blueprint Search failed to produce any valid blueprint.",
+    "blueprint_size": 0
+  },
+  {
+    "id": "797f7a5b",
+    "full_id": "797f7a5b65ca28b7e7156e7db1e9f117bd4a021de0cd512bfdbb0be897d89eab",
+    "difficulty": "Hard",
+    "task": "Which restaurants (not takeaway only) within 1 blocks of Washington Square Park have vegan mains for under $15?",
+    "gold_answer": "Shanghai villa",
+    "extracted_answer": "Spicy Moon West Village",
+    "f1": 0.0,
+    "accuracy": 0,
+    "answer_type": "string",
+    "time_seconds": 473.5,
+    "pipeline_error": null,
+    "blueprint_size": 1
+  }
+]
